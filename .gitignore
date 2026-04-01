@@ -1,0 +1,21 @@
+# Credentials and auth tokens — never commit
+.credentials.json
+
+# Runtime / generated data
+cache/
+downloads/
+file-history/
+session-env/
+sessions/
+shell-snapshots/
+telemetry/
+backups/
+history.jsonl
+
+# Project conversation logs — keep only memory subdirs
+projects/**
+!projects/**/memory/
+!projects/**/memory/**
+
+# Plugin marketplace content (fetched remotely, like node_modules)
+plugins/marketplaces/
